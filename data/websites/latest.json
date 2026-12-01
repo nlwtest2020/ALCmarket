@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "count": 18,
   "results": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:01.086192+00:00"
+      "last_checked": "2026-12-01T22:20:35.498473+00:00"
     },
     {
       "market": "moldova",
@@ -18,7 +18,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:01.969063+00:00"
+      "last_checked": "2026-12-01T22:20:35.948903+00:00"
     },
     {
       "market": "moldova",
@@ -27,16 +27,16 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:04.100992+00:00"
+      "last_checked": "2026-12-01T22:20:39.046199+00:00"
     },
     {
       "market": "moldova",
       "name": "Oratorica",
       "url": "https://www.oratorica.md",
       "status": "ok",
-      "change_ratio": 0.0047,
+      "change_ratio": 0.0798,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:05.937552+00:00"
+      "last_checked": "2026-12-01T22:20:40.389865+00:00"
     },
     {
       "market": "moldova",
@@ -45,7 +45,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:07.369190+00:00"
+      "last_checked": "2026-12-01T22:20:41.443674+00:00"
     },
     {
       "market": "moldova",
@@ -53,7 +53,7 @@
       "url": "https://alliancefrancaise.md",
       "status": "error",
       "error": "HTTPSConnectionPool(host='alliancefrancaise.md', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='alliancefrancaise.md', port=443): Failed to resolve 'alliancefrancaise.md' ([Errno -2] Name o",
-      "last_checked": "2026-11-30T15:00:07.533768+00:00",
+      "last_checked": "2026-12-01T22:20:41.475633+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -64,7 +64,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:09.401380+00:00"
+      "last_checked": "2026-12-01T22:20:42.723470+00:00"
     },
     {
       "market": "moldova",
@@ -73,7 +73,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:10.163568+00:00"
+      "last_checked": "2026-12-01T22:20:43.372414+00:00"
     },
     {
       "market": "moldova",
@@ -82,16 +82,16 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:10.700445+00:00"
+      "last_checked": "2026-12-01T22:20:43.698481+00:00"
     },
     {
       "market": "moldova",
       "name": "Smile English",
       "url": "https://englishclub.md",
       "status": "ok",
-      "change_ratio": 0.0004,
+      "change_ratio": 0.0122,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:11.927528+00:00"
+      "last_checked": "2026-12-01T22:20:44.554864+00:00"
     },
     {
       "market": "moldova",
@@ -100,7 +100,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:17.254902+00:00"
+      "last_checked": "2026-12-01T22:20:46.801153+00:00"
     },
     {
       "market": "georgia",
@@ -108,7 +108,7 @@
       "url": "https://alctbilisi.ge",
       "status": "error",
       "error": "HTTPSConnectionPool(host='alctbilisi.ge', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='alctbilisi.ge', port=443): Failed to resolve 'alctbilisi.ge' ([Errno -3] Temporary failure in name r",
-      "last_checked": "2026-11-30T15:00:27.265807+00:00",
+      "last_checked": "2026-12-01T22:20:49.137490+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -118,7 +118,7 @@
       "url": "https://www.goethe.de/ins/ge/en/index.html",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.goethe.de/ins/ge/en/index.html",
-      "last_checked": "2026-11-30T15:00:27.517467+00:00",
+      "last_checked": "2026-12-01T22:20:49.298292+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -128,7 +128,7 @@
       "url": "https://www.britishcouncil.ge",
       "status": "error",
       "error": "HTTPSConnectionPool(host='www.britishcouncil.ge', port=443): Read timed out. (read timeout=15)",
-      "last_checked": "2026-11-30T15:00:43.015662+00:00",
+      "last_checked": "2026-12-01T22:21:04.677498+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -139,16 +139,16 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:47.445655+00:00"
+      "last_checked": "2026-12-01T22:21:09.982770+00:00"
     },
     {
       "market": "georgia",
       "name": "Institut francais",
       "url": "https://institutfrancais.ge",
       "status": "ok",
-      "change_ratio": 0.1189,
-      "changed": true,
-      "last_checked": "2026-11-30T15:00:49.060983+00:00"
+      "change_ratio": 0.0334,
+      "changed": false,
+      "last_checked": "2026-12-01T22:21:11.162866+00:00"
     },
     {
       "market": "georgia",
@@ -157,7 +157,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:50.656805+00:00"
+      "last_checked": "2026-12-01T22:21:12.120723+00:00"
     },
     {
       "market": "georgia",
@@ -166,17 +166,8 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-11-30T15:00:57.455667+00:00"
+      "last_checked": "2026-12-01T22:21:20.160923+00:00"
     }
   ],
-  "changes": [
-    {
-      "market": "georgia",
-      "name": "Institut francais",
-      "url": "https://institutfrancais.ge",
-      "change_ratio": 0.1189,
-      "detected_at": "2026-11-30T15:00:49.060817+00:00",
-      "diff_preview": "--- \n+++ \n@@ -1 +1 @@\n-Institut Français Géorgie Menu Search Menu Institut Français Géorgie Cours Adultes Ado/Enfants Tarifs Inscription Livres d’apprentissage HANAF Examens Calendrier des examens Tarifs Types d’Examens DELF TCF Tout public (DAP) TEF/TEFAQ Test « Score IAE-Message » DAEFLE S’inscrire Cours de préparation aux examens Coopération culturelle et éducative Culture Universitaire et Scientifique Linguistique Nos missions Ecoles et enseignants Formations et mobilités Rendez-vous francophones Ressources pédagogiques Événements Appels à projets Étudier en France Les études et la recherche en France L’enseignement en France Recherche Santé Comment s’inscrire Choisir sa formation Candidature à une formation Procédure pré-consulaire Contactez Campus France Géorgie Programmes de bourses Mobilité étudiante Alumni Médiathèque Les ressources et activités de la médiathèque Tarifs S’inscrire à la Médiathèque La coopération dans le domaine du livre Le Programme d’aide à la publication (PAP) du nom de « Mérab Mamardashvili » Soutien à la mobilité d’un(e) auteur(e) pour une résidence de création littéraire en France Promotion des traductions publiées et soutien à la commercialisation Culturetheque Plan & Adresse Qui sommes-nous ? Missions et actions L’équipe Infos pratiques Offres d’emploi et de stage Partenaires Search Search for: Search Cours Adultes Ado/Enfants Tarifs Inscription Livres d’apprentissage HANAF Examens Calendrier des examens Tarifs Types d’Examens DELF TCF Tout public (DAP) TEF/TEFAQ Test « Score IAE-Message » DAEFLE S’inscrire Cours de préparation aux examens Coopération culturelle et éducative Culture Universitaire et Scientifique Linguistique Nos missions Ecoles et enseignants Formations et mobilités Rendez-vous francophones Ressources pédagogiques Événements Appels à projets Étudier en France Les études et la recherche en France L’enseignement en France Recherche Santé Comment s’inscrire Choisir sa formation Candidature à une formation Procédure pré-consulaire Contactez Campus France Géorgie Programmes de bourses Mobilité étudiante Alumni Médiathèque Les ressources et activités de la médiathèque Tarifs S’inscrire à la Médiathèque La coopération dans le domaine du livre Le Programme d’aide à la publication (PAP) du nom de « Mérab Mamardashvili » Soutien à la mobilité d’un(e) auteur(e) pour une résidence de création littéraire en France Promotion des traductions publiées et soutien à la commercialisation Culturetheque Plan & Adresse Qui sommes-nous ? Missions et actions L’équipe Infos pratiques Offres d’emploi et de stage Partenaires À la une Nos activités Cours → Examens → Étudier en France → Présentation de l’IFG Inscription au cours de français Inscriptions aux Examens Aucune inscription disponible. Événements à venir Etudes en France – les inscriptions sont ouvertes ! 01 octobre 2026 DFMS – DFMSA 12 novembre 2026 Voir plus Plan d'accès Réseaux Sociaux Inscription à notre Newsletter Inscription J'accepte les conditions Ajouter un autre email Col 1 Col 2 Ciné Club Partenaires Ambassade de France Université Franco-Géorgienne Test Test Demo 4 Demo 5 Demo 6 Institut Français de Géorgie Institut français, tous droits réservés 2026 back to top\n+Institut Français Géorgie Menu Search Menu Institut Français Géorgie Cours Adultes Ado/Enfants Tarifs Inscription Livres d’apprentissage HANAF Examens Calendrier des examens Tarifs Types d’Examens DELF TCF Tout public (DAP) TEF/TEFAQ Test « Score IAE-Message » DAEFLE S’inscrire Cours de préparation aux examens Coopération culturelle et éducative Culture Universitaire et Scientifique Linguistique Nos missions Ecoles et enseignants Formations et mobilités Rendez-vous francophones Ressources pédagogiques Événements Appels à projets Étudier en France Les études et la recherche en France L’enseignement en France Recherche Santé Comment s’inscrire Choisir sa formation Candidature à une formation Procédure pré-consulaire Contactez Campus France Géorgie Programmes de bourses Mobilité étudiante Alumni Médiathèque Les ressources et activités de la médiathèque Tarifs S’inscrire à la Médiathèque La coopération dans le domaine du livre Le Programme d’aide à la publication (PAP) du nom de « Mérab Mamardashvili » Soutien à la mobilité d’un(e) auteur(e) pour une résidence de création littéraire en France Promotion des traductions publiées et soutien à la commercialisation Culturetheque Plan & Adresse Qui sommes-nous ? Missions et actions L’équipe Infos pratiques Offres d’emploi et de stage Partenaires Search Search for: Search Cours Adultes Ado/Enfants Tarifs Inscription Livres d’apprentissage HANAF Examens Calendrier des examens Tarifs Types d’Examens DELF TCF Tout public (DAP) TEF/TEFAQ Test « Score IAE-Message » DAEFLE S’inscrire Cours de préparation aux examens Coopération culturelle et éducative Culture Universitaire et Scientifique Linguistique Nos missions Ecoles et enseignants Formations et mobilités Rendez-vous francophones Ressources pédagogiques Événements Appels à projets Étudier en France Les études et la recherche en France L’enseignement en France Recherche Santé Comment s’inscrire Choisir sa formation Candidature à une formation Procédure pré-consulaire Contactez Campus France Géorgie Programmes de bourses Mobilité étudiante Alumni Médiathèque Les ressources et activités de la médiathèque Tarifs S’inscrire à la Médiathèque La coopération dans le domaine du livre Le Programme d’aide à la publication (PAP) du nom de « Mérab Mamardashvili » Soutien à la mobilité d’un(e) auteur(e) pour une résidence de création littéraire en France Promotion des traductions publiées et soutien à la commercialisation Culturetheque Plan & Adresse Qui sommes-nous ? Missions et actions L’équipe Infos pratiques Offres d’emploi et de stage Partenaires À la une Nos activités Cours → Examens → Étudier en France → Présentation de l’IFG Inscription au cours de français Inscriptions aux Examens Aucune inscription disponible. Événements à venir Etudes en France – les inscriptions sont ouvertes ! 01 octobre 2026 DFMS – DFMSA 12 novembre 2026 27ᵉ édition du Festival International du Film de Tbilissi 01 décembre 2026 Présentation de traductions Médiathèque de l’Institut français de Géorgie 03 décembre 2026 Voir plus Plan d'accès Réseaux Sociaux Inscription à notre Newsletter Inscription J'accepte les conditions Ajouter un autre email Col 1 Col 2 Ciné Club Partenaires Ambassade de France Université Franco-Géorgienne Test Test Demo 4 Demo 5 Demo 6 Institut Français de Géorgie Institut français, tous droits réservés 2026 back to top"
-    }
-  ]
+  "changes": []
 }
