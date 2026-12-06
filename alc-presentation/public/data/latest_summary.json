@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:03:28.433824+00:00",
+  "generated_at": "2026-12-06T12:59:43.297801+00:00",
   "totals": {
     "facebook_tracked": 16,
     "instagram_tracked": 13,
@@ -142,7 +142,7 @@
       "instagram_followers": null,
       "instagram_status": "error",
       "instagram_error": "429 Client Error: Too Many Requests for url: https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fengleza_cu_snow%2F&is_from_rle",
-      "website_change_ratio": 0.0,
+      "website_change_ratio": 0.0052,
       "website_status": "ok",
       "website_error": null
     },
@@ -207,7 +207,7 @@
       "instagram_followers": null,
       "instagram_status": "error",
       "instagram_error": "429 Client Error: Too Many Requests for url: https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsmile.english.club%2F&is_from_rle",
-      "website_change_ratio": 0.0005,
+      "website_change_ratio": 0.0002,
       "website_status": "ok",
       "website_error": null
     },
