@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "count": 18,
   "results": [
     {
@@ -7,9 +7,9 @@
       "name": "ALC Moldova",
       "url": "https://alc.md",
       "status": "ok",
-      "change_ratio": 0.1219,
-      "changed": true,
-      "last_checked": "2026-12-09T17:42:48.310997+00:00"
+      "change_ratio": 0.0003,
+      "changed": false,
+      "last_checked": "2026-12-10T19:20:30.583541+00:00"
     },
     {
       "market": "moldova",
@@ -18,25 +18,25 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:42:48.832998+00:00"
+      "last_checked": "2026-12-10T19:20:31.408390+00:00"
     },
     {
       "market": "moldova",
       "name": "Linguata",
       "url": "https://linguata.md",
       "status": "ok",
-      "change_ratio": 0.0,
+      "change_ratio": 0.001,
       "changed": false,
-      "last_checked": "2026-12-09T17:42:51.473673+00:00"
+      "last_checked": "2026-12-10T19:20:34.166620+00:00"
     },
     {
       "market": "moldova",
       "name": "Oratorica",
       "url": "https://www.oratorica.md",
       "status": "ok",
-      "change_ratio": 0.0,
+      "change_ratio": 0.0065,
       "changed": false,
-      "last_checked": "2026-12-09T17:42:52.568547+00:00"
+      "last_checked": "2026-12-10T19:20:35.656171+00:00"
     },
     {
       "market": "moldova",
@@ -45,7 +45,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:42:53.209944+00:00"
+      "last_checked": "2026-12-10T19:20:36.123602+00:00"
     },
     {
       "market": "moldova",
@@ -53,7 +53,7 @@
       "url": "https://alliancefrancaise.md",
       "status": "error",
       "error": "HTTPSConnectionPool(host='alliancefrancaise.md', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='alliancefrancaise.md', port=443): Failed to resolve 'alliancefrancaise.md' ([Errno -2] Name o",
-      "last_checked": "2026-12-09T17:42:53.348024+00:00",
+      "last_checked": "2026-12-10T19:20:36.292309+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -64,7 +64,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:42:54.371647+00:00"
+      "last_checked": "2026-12-10T19:20:37.987544+00:00"
     },
     {
       "market": "moldova",
@@ -73,7 +73,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:42:55.066416+00:00"
+      "last_checked": "2026-12-10T19:20:38.727993+00:00"
     },
     {
       "market": "moldova",
@@ -82,16 +82,16 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:42:55.270786+00:00"
+      "last_checked": "2026-12-10T19:20:39.045431+00:00"
     },
     {
       "market": "moldova",
       "name": "Smile English",
       "url": "https://englishclub.md",
       "status": "ok",
-      "change_ratio": 0.0008,
+      "change_ratio": 0.0004,
       "changed": false,
-      "last_checked": "2026-12-09T17:42:56.166275+00:00"
+      "last_checked": "2026-12-10T19:20:40.239472+00:00"
     },
     {
       "market": "moldova",
@@ -100,7 +100,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:43:01.311841+00:00"
+      "last_checked": "2026-12-10T19:20:42.357249+00:00"
     },
     {
       "market": "georgia",
@@ -108,7 +108,7 @@
       "url": "https://alctbilisi.ge",
       "status": "error",
       "error": "HTTPSConnectionPool(host='alctbilisi.ge', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='alctbilisi.ge', port=443): Failed to resolve 'alctbilisi.ge' ([Errno -3] Temporary failure in name r",
-      "last_checked": "2026-12-09T17:43:03.499094+00:00",
+      "last_checked": "2026-12-10T19:20:51.072203+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -118,7 +118,7 @@
       "url": "https://www.goethe.de/ins/ge/en/index.html",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.goethe.de/ins/ge/en/index.html",
-      "last_checked": "2026-12-09T17:43:03.746839+00:00",
+      "last_checked": "2026-12-10T19:20:51.285269+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -128,7 +128,7 @@
       "url": "https://www.britishcouncil.ge",
       "status": "error",
       "error": "HTTPSConnectionPool(host='www.britishcouncil.ge', port=443): Read timed out. (read timeout=15)",
-      "last_checked": "2026-12-09T17:43:19.099261+00:00",
+      "last_checked": "2026-12-10T19:21:06.628764+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -139,16 +139,16 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:43:23.349116+00:00"
+      "last_checked": "2026-12-10T19:21:12.221986+00:00"
     },
     {
       "market": "georgia",
       "name": "Institut francais",
       "url": "https://institutfrancais.ge",
       "status": "ok",
-      "change_ratio": 0.0081,
+      "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:43:24.019621+00:00"
+      "last_checked": "2026-12-10T19:21:13.870673+00:00"
     },
     {
       "market": "georgia",
@@ -157,7 +157,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:43:25.020177+00:00"
+      "last_checked": "2026-12-10T19:21:15.301482+00:00"
     },
     {
       "market": "georgia",
@@ -166,17 +166,8 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-09T17:43:31.293331+00:00"
+      "last_checked": "2026-12-10T19:21:23.778634+00:00"
     }
   ],
-  "changes": [
-    {
-      "market": "moldova",
-      "name": "ALC Moldova",
-      "url": "https://alc.md",
-      "change_ratio": 0.1219,
-      "detected_at": "2026-12-09T17:42:48.310760+00:00",
-      "diff_preview": "--- \n+++ \n@@ -1 +1 @@\n-English Courses Chișinău | ALC Moldova Courses Pricing FAQ 079 222 447 RO RU EN Level Test Courses Pricing FAQ 079 222 447 RO RU EN English Level Test ENGLISH COURSES CHIȘINĂU. English for adults, teens and professionals — online or in-person, in Chișinău. Register Now View Courses NEW COURSES ✕ START — OCTOBER 8, 2026 Conversation Club with Lucy Poulson (Native Speaker) 🗓️ Every Thursday, 18:30–20:00 📍 In person ⏳ October 8 – December 17, 2026 2,500 MDL Register → START — OCTOBER 19, 2026 Artificial Intelligence Course (AI for Productivity) 🗓️ Tue/Thu, 18:30–19:30 📍 In person ⏳ 4 weeks 3,500 MDL Register → START — NOVEMBER 2, 2026 English Courses — Beginner Level 🗓️ 9:00 / 17:00 / 18:30 📍 In person ⏳ 3 months 6,000 MDL Register → START — NOVEMBER 2, 2026 New Course! English Through News & Current Events 🗓️ 9:00 / 14:00 / 18:30 📍 Online ⏳ 1 month (one module) 2,200 MDL Register → Limited spots — register now to secure your place 6,000+ Students Trained 25+ Certified Teachers 80+ Partner Companies 1,000+ Exam-Ready Students OUR COURSES From everyday conversation to exam mastery and corporate fluency. Most Popular General English Learn to speak and write fluently. Small groups, practical lessons, real progress. Morning 9:00 Adults Perfect your English at a balanced pace, in a relaxed and motivating environment. 2 sessions/week · 2h15 per session Small groups and personalised feedback 10% discount for morning programme 5,400 MDL · 72 hrs · 3 months Afternoon 16:00 Teens Improve your English beyond school hours. Real progress, better exam results. Focus on conversations and real communication Interactive lessons with projects and presentations Free assessment test 6,000 MDL · 72 hrs · 3 months Evening 18:30 Adults Develop your fluency for personal and professional life — meetings, presentations, emails. Flexible schedule after work hours Small groups and personalised attention Practical English used directly at work 6,000 MDL · 72 hrs · 3 months Register → Individual Exam Preparation Course Cambridge B2/C1 · IELTS · SAT 5000 MDL 10 sessions · online (flexible schedule) Register → New Course! English Through News & Current Events — Online Learn English using real news and media content. 2200 MDL 16 academic hours · twice/week · limited spots Register → New Course! English for Professional Communication — Online Practical English for real workplace situations. 2000 MDL 16 academic hours · twice/week · limited spots Register → Romanian & Russian Fast integration and effective communication. Courses for expats and professionals, online or in-person. 5000 MDL 48 hours · 3 months Register → Specialized English One-to-one courses for law, medicine, business, accountancy and other professional fields. 500 MDL per 60-min session Register → Why Choose ALC Qualified & Experienced Teachers Learn from education experts who know how to turn theory into real communication. Real Results Achieve visible results — fluency, confidence and measurable progress in a short time. Total Flexibility Organize your lessons around your schedule: morning, afternoon or evening, online or in-person, group or individual. Fair & Accessible Pricing Market-rate pricing, no hidden fees. Quality education at an accessible cost. PRICING Transparent pricing. No hidden fees. Group Course 6000 MDL · 72 hours · 3 months 8–10 students per group Online or face-to-face Mon/Wed or Tue/Thu 10% discount for returning students Register Now Individual Course 500 MDL · per 60-min session Flexible schedule Online or offline Content tailored to your goals Study materials included Call to Book Discounts 10% Returning students who pay in full within the first week of the new course. 250 MDL Refer a friend who enrolls and get 250 MDL off your next course. Free Trial Anyone can attend a trial lesson. Register in advance to reserve your spot. FAQ When do lessons take place? Two semesters per year: January–May and September–December. Monday/Wednesday or Tuesday/Thursday, 2h15 per session. Times: 9:00 / 11:00 / 16:30 / 18:30. Summer intensive also available (Mon/Wed/Fri, 2 months). Do I need to take a placement test? Yes — unless you have zero English. The test has two parts: a written grammar test (~30–40 min) followed by an oral test at our premises. Call 079 222 447 to schedule. How many students per group? Maximum 8–10 students per group. Small groups are essential to our teaching philosophy — more speaking time, more feedback, faster progress. Can I have individual lessons? Yes. Individual lessons are 60 minutes and cost 500 MDL. We recommend a set of 10 sessions (5000 MDL). Schedule is agreed with your teacher. Available online and offline. Can I attend a free trial lesson? Yes — anyone can attend a trial lesson free of charge. Register in advance to secure your place. Call 079 222 447 or use the registration form. What are the school's opening hours? Monday to Friday, 9:00–19:00. Located at Mihai Eminescu Street 41/1, Chișinău. Call us at 079 222 447 . What Our Students Say ★★★★★ \"It is a great center, for teachers and students. Everyone has the chance to share emotions and experience, to discover new things and to improve your level of English. Great job, team ALC!\" Ala ★★★★★ \"I always found passionate teachers here who constantly strive to improve. A great center with comfortable rooms, always creating an interesting atmosphere with diverse events. I recommend ALC.\" Eugeniu ★★★★★ \"A language school that cares about the quality of studies and creates a friendly atmosphere. I go there with pleasure!\" Mircea 5/5 Reviews Ready to start? Spots are limited. Reserve yours today. Register Now 079 222 447 A Program of American Councils American Learning Center Moldova — excellence in language education since 1994. 079 222 447 alc.md@americancouncils.org Courses General English (Group) Exam Preparation News & Current Events Professional Communication Romanian & Russian Specialized English Quick Links Pricing FAQ Level Test Register Call Us © 2026 American Learning Center. ALC. Privacy Statement ↑\n+English Courses Chișinău | ALC Moldova Courses Pricing FAQ 079 222 447 RO RU EN Level Test Courses Pricing FAQ 079 222 447 RO RU EN English Level Test ENGLISH COURSES CHIȘINĂU. English for adults, teens and professionals — online or in-person, in Chișinău. Register Now View Courses NEW COURSES ✕ START — JANUARY 11, 2027 English Course for Adults 🗓️ Hours: 9:00 / 17:00 / 18:30 📍 In person at the ALC office ⏳ 3 months 6,000 MDL Register → START — JANUARY 11, 2027 English Course for Teenagers 🗓️ 16:00 – 18:15 (Mon/Wed or Tue/Thu) 📍 In person at the ALC office ⏳ 3 months 6,000 MDL Register → START — JANUARY 21, 2027 Conversation Club with Lucy Poulson (Native Speaker) 🗓️ Every Thursday, 18:30 – 20:00 📍 In person ⏳ January 21 – May 20, 2027 4,350 MDL 4 months · pay in 2 instalments Register → START — JANUARY 26, 2027 English Course for Children (ages 8–10) 🗓️ 13:30 – 14:30 (Tuesday and Thursday) 📍 In person at the ALC office ⏳ 4 months 2,500 MDL / month Register → Limited spots — register now to secure your place 6,000+ Students Trained 25+ Certified Teachers 80+ Partner Companies 1,000+ Exam-Ready Students OUR COURSES From everyday conversation to exam mastery and corporate fluency. Most Popular General English Learn to speak and write fluently. Small groups, practical lessons, real progress. Morning 9:00 Adults Perfect your English at a balanced pace, in a relaxed and motivating environment. 2 sessions/week · 2h15 per session Small groups and personalised feedback 10% discount for morning programme 5,400 MDL · 72 hrs · 3 months Afternoon 16:00 Teens Improve your English beyond school hours. Real progress, better exam results. Focus on conversations and real communication Interactive lessons with projects and presentations Free assessment test 6,000 MDL · 72 hrs · 3 months Evening 18:30 Adults Develop your fluency for personal and professional life — meetings, presentations, emails. Flexible schedule after work hours Small groups and personalised attention Practical English used directly at work 6,000 MDL · 72 hrs · 3 months Register → Individual Exam Preparation Course Cambridge B2/C1 · IELTS · SAT 5500 MDL 10 sessions · online (flexible schedule) Register → Small-Group English Courses (2–3 people) More individual attention. More time to communicate. Progress at your own pace. Price per person Group of 3 – 2,700 MDL Group of 2 – 4,000 MDL Duration – 2 months Register → Individual Romanian & Russian Course Fast integration and effective communication. Courses for expats and professionals, online or in-person. 550 MDL per 60-min session Register → Specialized English One-to-one courses for law, medicine, business, accountancy and other professional fields. 550 MDL per 60-min session Register → Why Choose ALC Qualified & Experienced Teachers Learn from education experts who know how to turn theory into real communication. Real Results Achieve visible results — fluency, confidence and measurable progress in a short time. Total Flexibility Organize your lessons around your schedule: morning, afternoon or evening, online or in-person, group or individual. Fair & Accessible Pricing Market-rate pricing, no hidden fees. Quality education at an accessible cost. PRICING Transparent pricing. No hidden fees. Group Course 6000 MDL · 72 hours · 3 months 8–10 students per group Online or face-to-face Mon/Wed or Tue/Thu 10% discount for returning students Register Now Individual Course 550 MDL · per 60-min session Flexible schedule Online or offline Content tailored to your goals Study materials included Call to Book Discounts 10% Returning students who pay in full within the first week of the new course. 250 MDL Refer a friend who enrolls and get 250 MDL off your next course. Free Trial Anyone can attend a trial lesson. Register in advance to reserve your spot. FAQ When do lessons take place? Two semesters per year: January–May and September–December. Monday/Wednesday or Tuesday/Thursday, 2h15 per session. Times: 9:00 / 11:00 / 16:30 / 18:30. Summer intensive also available (Mon/Wed/Fri, 2 months). Do I need to take a placement test? Yes — unless you have zero English. The test has two parts: a written grammar test (~30–40 min) followed by an oral test at our premises. Call 079 222 447 to schedule. How many students per group? Maximum 8–10 students per group. Small groups are essential to our teaching philosophy — more speaking time, more feedback, faster progress. Can I have individual lessons? Yes. Individual lessons are 60 minutes and cost 550 MDL. We recommend a set of 10 sessions (5500 MDL). Schedule is agreed with your teacher. Available online and offline. Can I attend a free trial lesson? Yes — anyone can attend a trial lesson free of charge. Register in advance to secure your place. Call 079 222 447 or use the registration form. What are the school's opening hours? Monday to Friday, 9:00–19:00. Located at Mihai Eminescu Street 41/1, Chișinău. Call us at 079 222 447 . What Our Students Say ★★★★★ \"It is a great center, for teachers and students. Everyone has the chance to share emotions and experience, to discover new things and to improve your level of English. Great job, team ALC!\" Ala ★★★★★ \"I always found passionate teachers here who constantly strive to improve. A great center with comfortable rooms, always creating an interesting atmosphere with diverse events. I recommend ALC.\" Eugeniu ★★★★★ \"A language school that cares about the quality of studies and creates a friendly atmosphere. I go there with pleasure!\" Mircea 5/5 Reviews Ready to start? Spots are limited. Reserve yours today. Register Now 079 222 447 A Program of American Councils American Learning Center Moldova — excellence in language education since 1994. 079 222 447 alc.md@americancouncils.org Courses General English (Group) Exam Preparation Small-Group English Romanian & Russian Specialized English Quick Links Pricing FAQ Level Test Register Call Us © 2026 American Learning Center. ALC. Privacy Statement ↑"
-    }
-  ]
+  "changes": []
 }
