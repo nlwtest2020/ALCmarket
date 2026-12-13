@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:22:20.877202+00:00",
+  "generated_at": "2026-12-13T18:54:56.027035+00:00",
   "totals": {
     "facebook_tracked": 16,
     "instagram_tracked": 13,
@@ -207,7 +207,7 @@
       "instagram_followers": null,
       "instagram_status": "error",
       "instagram_error": "429 Client Error: Too Many Requests for url: https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsmile.english.club%2F&is_from_rle",
-      "website_change_ratio": 0.0004,
+      "website_change_ratio": 0.0003,
       "website_status": "ok",
       "website_error": null
     },
