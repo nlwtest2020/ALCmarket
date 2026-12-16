@@ -7,9 +7,9 @@
       "name": "ALC Moldova",
       "url": "https://alc.md",
       "status": "ok",
-      "change_ratio": 0.067,
+      "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:35.740604+00:00"
+      "last_checked": "2026-12-16T15:09:47.284621+00:00"
     },
     {
       "market": "moldova",
@@ -18,7 +18,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:36.363825+00:00"
+      "last_checked": "2026-12-16T15:09:47.740810+00:00"
     },
     {
       "market": "moldova",
@@ -27,16 +27,16 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:37.935447+00:00"
+      "last_checked": "2026-12-16T15:09:49.270820+00:00"
     },
     {
       "market": "moldova",
       "name": "Oratorica",
       "url": "https://www.oratorica.md",
       "status": "ok",
-      "change_ratio": 0.0,
+      "change_ratio": 0.0622,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:39.075772+00:00"
+      "last_checked": "2026-12-16T15:09:50.278932+00:00"
     },
     {
       "market": "moldova",
@@ -45,7 +45,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:40.568273+00:00"
+      "last_checked": "2026-12-16T15:09:51.045917+00:00"
     },
     {
       "market": "moldova",
@@ -53,7 +53,7 @@
       "url": "https://alliancefrancaise.md",
       "status": "error",
       "error": "HTTPSConnectionPool(host='alliancefrancaise.md', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='alliancefrancaise.md', port=443): Failed to resolve 'alliancefrancaise.md' ([Errno -2] Name o",
-      "last_checked": "2026-12-16T00:04:40.738977+00:00",
+      "last_checked": "2026-12-16T15:09:51.194136+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -64,7 +64,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:42.011246+00:00"
+      "last_checked": "2026-12-16T15:09:52.277838+00:00"
     },
     {
       "market": "moldova",
@@ -73,7 +73,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:42.640717+00:00"
+      "last_checked": "2026-12-16T15:09:52.909513+00:00"
     },
     {
       "market": "moldova",
@@ -82,7 +82,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:42.940013+00:00"
+      "last_checked": "2026-12-16T15:09:53.142576+00:00"
     },
     {
       "market": "moldova",
@@ -91,7 +91,7 @@
       "status": "ok",
       "change_ratio": 0.0004,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:43.840539+00:00"
+      "last_checked": "2026-12-16T15:09:53.950742+00:00"
     },
     {
       "market": "moldova",
@@ -100,7 +100,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:04:46.163976+00:00"
+      "last_checked": "2026-12-16T15:09:56.112472+00:00"
     },
     {
       "market": "georgia",
@@ -108,7 +108,7 @@
       "url": "https://alctbilisi.ge",
       "status": "error",
       "error": "HTTPSConnectionPool(host='alctbilisi.ge', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='alctbilisi.ge', port=443): Failed to resolve 'alctbilisi.ge' ([Errno -3] Temporary failure in name r",
-      "last_checked": "2026-12-16T00:04:52.179885+00:00",
+      "last_checked": "2026-12-16T15:09:58.257188+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -118,7 +118,7 @@
       "url": "https://www.goethe.de/ins/ge/en/index.html",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.goethe.de/ins/ge/en/index.html",
-      "last_checked": "2026-12-16T00:04:52.417276+00:00",
+      "last_checked": "2026-12-16T15:09:58.461640+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -128,7 +128,7 @@
       "url": "https://www.britishcouncil.ge",
       "status": "error",
       "error": "HTTPSConnectionPool(host='www.britishcouncil.ge', port=443): Read timed out. (read timeout=15)",
-      "last_checked": "2026-12-16T00:05:07.560756+00:00",
+      "last_checked": "2026-12-16T15:10:13.565800+00:00",
       "change_ratio": null,
       "changed": false
     },
@@ -139,16 +139,16 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:05:11.459854+00:00"
+      "last_checked": "2026-12-16T15:10:18.035542+00:00"
     },
     {
       "market": "georgia",
       "name": "Institut francais",
       "url": "https://institutfrancais.ge",
       "status": "ok",
-      "change_ratio": 0.0096,
+      "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:05:12.457680+00:00"
+      "last_checked": "2026-12-16T15:10:18.629441+00:00"
     },
     {
       "market": "georgia",
@@ -157,7 +157,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:05:13.691246+00:00"
+      "last_checked": "2026-12-16T15:10:19.548105+00:00"
     },
     {
       "market": "georgia",
@@ -166,7 +166,7 @@
       "status": "ok",
       "change_ratio": 0.0,
       "changed": false,
-      "last_checked": "2026-12-16T00:05:20.730229+00:00"
+      "last_checked": "2026-12-16T15:10:26.817078+00:00"
     }
   ],
   "changes": []
