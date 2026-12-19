@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:24:21.514768+00:00",
+  "generated_at": "2026-12-19T09:55:21.590952+00:00",
   "totals": {
     "facebook_tracked": 16,
     "instagram_tracked": 13,
@@ -18,9 +18,9 @@
       "error": 0
     },
     "website": {
-      "ok": 14,
+      "ok": 13,
       "partial": 0,
-      "error": 4
+      "error": 5
     }
   },
   "competitors": [
@@ -79,9 +79,9 @@
       "instagram_followers": null,
       "instagram_status": "partial",
       "instagram_error": "followers_not_found_on_public_profile",
-      "website_change_ratio": 0.0,
-      "website_status": "ok",
-      "website_error": null
+      "website_change_ratio": null,
+      "website_status": "error",
+      "website_error": "500 Server Error: Internal Server Error for url: https://gaiholding.com.ge/"
     },
     {
       "market": "georgia",
@@ -181,7 +181,7 @@
       "instagram_followers": null,
       "instagram_status": "partial",
       "instagram_error": "followers_not_found_on_public_profile",
-      "website_change_ratio": 0.0,
+      "website_change_ratio": 0.0058,
       "website_status": "ok",
       "website_error": null
     },
@@ -207,7 +207,7 @@
       "instagram_followers": null,
       "instagram_status": "partial",
       "instagram_error": "followers_not_found_on_public_profile",
-      "website_change_ratio": 0.0003,
+      "website_change_ratio": 0.0006,
       "website_status": "ok",
       "website_error": null
     },
