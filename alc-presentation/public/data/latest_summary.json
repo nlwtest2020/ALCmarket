@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:08:10.492399+00:00",
+  "generated_at": "2026-12-23T11:15:54.246262+00:00",
   "totals": {
     "facebook_tracked": 16,
     "instagram_tracked": 13,
@@ -181,7 +181,7 @@
       "instagram_followers": null,
       "instagram_status": "partial",
       "instagram_error": "followers_not_found_on_public_profile",
-      "website_change_ratio": 0.0,
+      "website_change_ratio": 0.0677,
       "website_status": "ok",
       "website_error": null
     },
@@ -207,7 +207,7 @@
       "instagram_followers": null,
       "instagram_status": "partial",
       "instagram_error": "followers_not_found_on_public_profile",
-      "website_change_ratio": 0.0005,
+      "website_change_ratio": 0.0003,
       "website_status": "ok",
       "website_error": null
     },
