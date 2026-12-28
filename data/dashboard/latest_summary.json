@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:00:32.851311+00:00",
+  "generated_at": "2026-12-28T12:53:37.185065+00:00",
   "totals": {
     "facebook_tracked": 16,
     "instagram_tracked": 13,
@@ -46,9 +46,9 @@
       "instagram_followers": null,
       "instagram_status": "partial",
       "instagram_error": "followers_not_found_on_public_profile",
-      "website_change_ratio": null,
-      "website_status": "error",
-      "website_error": "HTTPSConnectionPool(host='bc.ge', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='bc.ge', port=443) at 0x7fdb0f27d9d0>, 'Connection to bc.ge timed out. (connect timeout=15)'))"
+      "website_change_ratio": 0.0,
+      "website_status": "ok",
+      "website_error": null
     },
     {
       "market": "georgia",
@@ -79,9 +79,9 @@
       "instagram_followers": null,
       "instagram_status": "partial",
       "instagram_error": "followers_not_found_on_public_profile",
-      "website_change_ratio": 0.0,
-      "website_status": "ok",
-      "website_error": null
+      "website_change_ratio": null,
+      "website_status": "error",
+      "website_error": "HTTPSConnectionPool(host='gaiholding.com.ge', port=443): Read timed out. (read timeout=15)"
     },
     {
       "market": "georgia",
@@ -207,7 +207,7 @@
       "instagram_followers": null,
       "instagram_status": "partial",
       "instagram_error": "followers_not_found_on_public_profile",
-      "website_change_ratio": 0.0006,
+      "website_change_ratio": 0.0004,
       "website_status": "ok",
       "website_error": null
     },
